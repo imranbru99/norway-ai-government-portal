@@ -1,0 +1,414 @@
+{
+  "name": "Norway",
+  "slug": "norway",
+  "iso2": "NO",
+  "accent": "#BA0C2F",
+  "capital": "Oslo",
+  "officialName": "Kingdom of Norway",
+  "tagline": "Oslo desks for the Støre government under King Haakon VIII",
+  "population": "About 5.6 million",
+  "departmentsOnline": 6,
+  "languages": [
+    "Norwegian",
+    "Sami"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Records King Haakon VIII's accession on 28 August 2026 and Støre as prime minister",
+    "Names Helsenorge, NAV, Skatteetaten, Lånekassen and Statens vegvesen",
+    "Routes by fylke and kommune, from Oslo and Vestland to Trøndelag and Troms"
+  ],
+  "priorityServices": [
+    "hod",
+    "kd",
+    "fin",
+    "aid",
+    "sd",
+    "kdd"
+  ],
+  "nationalFocus": "Helsenorge, NAV, Skatteetaten and the kommune, under the Støre government.",
+  "geo": {
+    "levels": [
+      "County",
+      "Municipality",
+      "District"
+    ],
+    "regions": [
+      {
+        "name": "Oslo",
+        "districts": [
+          {
+            "name": "Oslo",
+            "areas": [
+              "Frogner",
+              "Gamle Oslo",
+              "Grünerløkka"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vestland",
+        "districts": [
+          {
+            "name": "Bergen",
+            "areas": [
+              "Bergenhus",
+              "Årstad"
+            ]
+          },
+          {
+            "name": "Kinn",
+            "areas": [
+              "Florø",
+              "Måløy"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Trøndelag",
+        "districts": [
+          {
+            "name": "Trondheim",
+            "areas": [
+              "Midtbyen",
+              "Lademoen"
+            ]
+          },
+          {
+            "name": "Steinkjer",
+            "areas": [
+              "Steinkjer",
+              "Ogndal"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Troms",
+        "districts": [
+          {
+            "name": "Tromsø",
+            "areas": [
+              "Tromsøya",
+              "Tromsdalen"
+            ]
+          },
+          {
+            "name": "Harstad",
+            "areas": [
+              "Harstad",
+              "Kanebogen"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary constitutional monarchy. The Council of State is accountable to the Storting, and the King is head of state.",
+  "executive": "King Haakon VIII acceded on 28 August 2026. Jonas Gahr Støre of the Labour Party remains Prime Minister. Checked 2 December 2026.",
+  "repoDescription": "Norway citizen desk for the Støre government under King Haakon VIII, including Helsenorge, NAV, Skatteetaten, and Statens vegvesen.",
+  "sources": [
+    "https://www.regjeringen.no/",
+    "https://en.wikipedia.org/wiki/St%C3%B8re_cabinet"
+  ],
+  "ministries": [
+    {
+      "slug": "hod",
+      "name": "Helse- og omsorgsdepartementet",
+      "icon": "HeartPulse",
+      "description": "The Ministry of Health and Care Services steers specialist care, municipal care policy and the Helsenorge channel residents use.",
+      "services": [
+        {
+          "name": "Helsenorge record check",
+          "description": "See which GP and which treatments Helsenorge shows for a person."
+        },
+        {
+          "name": "GP change",
+          "description": "Ask to change the regular GP after a move between kommuner."
+        },
+        {
+          "name": "Specialist-referral status",
+          "description": "Ask a hospital trust whether a GP referral has been received."
+        }
+      ],
+      "commonIssues": [
+        "Record still shows a GP in a previous kommune",
+        "Change refused because the folkeregister address is old",
+        "Referral missing the GP's reference"
+      ],
+      "documentTips": [
+        "The national identity number is required.",
+        "Update the folkeregister before the GP change."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a Helsenorge record",
+          "steps": [
+            {
+              "title": "Use the fødselsnummer",
+              "body": "A name search is not how Helsenorge opens the record."
+            },
+            {
+              "title": "Update the address first",
+              "body": "The GP list follows the registered kommune."
+            },
+            {
+              "title": "Quote the reference",
+              "body": "The trust will not search on a first name alone."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "kd",
+      "name": "Kunnskapsdepartementet",
+      "icon": "GraduationCap",
+      "description": "The Ministry of Education and Research covers schools, kindergartens and Lånekassen student finance.",
+      "services": [
+        {
+          "name": "School place in the kommune",
+          "description": "Apply for a public-school place through the kommune of residence."
+        },
+        {
+          "name": "Lånekassen application",
+          "description": "Apply for student finance from Lånekassen for a recognised programme."
+        },
+        {
+          "name": "Kindergarten place",
+          "description": "Apply to the kommune for a barnehage place."
+        }
+      ],
+      "commonIssues": [
+        "School says the address is outside the catchment",
+        "Application rejected because the institution code is wrong",
+        "Place offered in a different district from the address"
+      ],
+      "documentTips": [
+        "The folkeregister address is what the skolekrets uses.",
+        "The student number and the programme code must match."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for a public-school place",
+          "steps": [
+            {
+              "title": "Prove the address",
+              "body": "A relative's letter is not the folkeregister."
+            },
+            {
+              "title": "Confirm the programme code",
+              "body": "Upper-secondary and higher-education codes are different."
+            },
+            {
+              "title": "Name the district",
+              "body": "Oslo districts do not share one waiting list."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "fin",
+      "name": "Finansdepartementet",
+      "icon": "Receipt",
+      "description": "The Ministry of Finance steers Skatteetaten, which assesses tax and holds the tax-return channel.",
+      "services": [
+        {
+          "name": "Tax-return question",
+          "description": "Ask Skatteetaten about a tax return for a named year."
+        },
+        {
+          "name": "Tax-deduction card",
+          "description": "Check the deduction card an employer is using."
+        },
+        {
+          "name": "Value-added tax registration",
+          "description": "Register a business for merverdiavgift when the threshold is met."
+        }
+      ],
+      "commonIssues": [
+        "Return filed under an old address",
+        "Card still shows a previous employer",
+        "Registration name differs from the business register"
+      ],
+      "documentTips": [
+        "Quote the year and the fødselsnummer.",
+        "Update the employment in the tax channel."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask about a tax return",
+          "steps": [
+            {
+              "title": "Quote the year",
+              "body": "The agency will not discuss every year in one file."
+            },
+            {
+              "title": "Name the employer",
+              "body": "A verbal job offer is not on the card."
+            },
+            {
+              "title": "Match the organisation number",
+              "body": "A trading name alone is not the taxpayer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "aid",
+      "name": "Arbeids- og inkluderingsdepartementet",
+      "icon": "HandHeart",
+      "description": "The Ministry of Labour and Inclusion steers NAV, which pays benefits and runs the labour-market service.",
+      "services": [
+        {
+          "name": "NAV benefit question",
+          "description": "Ask NAV about a benefit already in payment."
+        },
+        {
+          "name": "Work-assessment meeting",
+          "description": "Book the NAV meeting a work-assessment requires."
+        },
+        {
+          "name": "Parental-benefit start",
+          "description": "Ask when parental benefit can start."
+        }
+      ],
+      "commonIssues": [
+        "Benefit cut because hours were reported late",
+        "Meeting offered in the wrong kommune",
+        "Start date refused because the employer income is missing"
+      ],
+      "documentTips": [
+        "Have the employer note and the fødselsnummer.",
+        "Say which kommune you are registered in."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask NAV about a benefit",
+          "steps": [
+            {
+              "title": "Quote the NAV file",
+              "body": "The kommune social-service file is a different number."
+            },
+            {
+              "title": "Book the local NAV",
+              "body": "A phone message does not replace the meeting if the letter asks for one."
+            },
+            {
+              "title": "Confirm the income report",
+              "body": "NAV will not guess the income."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sd",
+      "name": "Samferdselsdepartementet",
+      "icon": "Car",
+      "description": "The Ministry of Transport steers Statens vegvesen for driver cards and vehicles, and the rail and coastal bodies.",
+      "services": [
+        {
+          "name": "Driver-card renewal",
+          "description": "Renew a driver card with Statens vegvesen."
+        },
+        {
+          "name": "Vehicle re-registration",
+          "description": "Transfer a vehicle to a new owner in the vehicle register."
+        },
+        {
+          "name": "Ferry or road-toll query",
+          "description": "Ask about a toll or ferry charge on a named crossing."
+        }
+      ],
+      "commonIssues": [
+        "Medical note older than the class allows",
+        "Still recorded to the seller",
+        "Payment missing the agreement number"
+      ],
+      "documentTips": [
+        "The office tells you if that class needs a medical note.",
+        "Both parties need the codes the register issues."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Renew a driver card",
+          "steps": [
+            {
+              "title": "Book the trafikkstasjon",
+              "body": "A private clinic note is used only if the rules accept it."
+            },
+            {
+              "title": "Use the codes",
+              "body": "Paying a fee does not transfer the name."
+            },
+            {
+              "title": "Quote the invoice",
+              "body": "A bank reference without it will not clear the charge."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kdd",
+      "name": "Kommunal- og distriktsdepartementet",
+      "icon": "Landmark",
+      "description": "The Ministry of Local Government and Regional Development covers the kommuner, the folkeregister framework and district policy.",
+      "services": [
+        {
+          "name": "Folkeregister move",
+          "description": "Report a move so the population register follows the new kommune."
+        },
+        {
+          "name": "Kommune certificate",
+          "description": "Ask the kommune for a certificate of residence."
+        },
+        {
+          "name": "Building-application status",
+          "description": "Ask the kommune about a building application already lodged."
+        }
+      ],
+      "commonIssues": [
+        "School and GP still use the old kommune",
+        "Certificate rejected as too old",
+        "Status request missing the case number"
+      ],
+      "documentTips": [
+        "File the move before those other requests.",
+        "It should state the kommune and the date."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Report a move in the folkeregister",
+          "steps": [
+            {
+              "title": "File the move",
+              "body": "Other agencies copy this address."
+            },
+            {
+              "title": "Order it from the right kommune",
+              "body": "Oslo will not certify a Bergen address."
+            },
+            {
+              "title": "Use the case number",
+              "body": "A street name can match more than one plot."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
